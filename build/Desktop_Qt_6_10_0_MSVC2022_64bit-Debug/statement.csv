@@ -1,0 +1,9 @@
+Opening Chequing,$88.11
+Opening Savings,$0.00
+
+Time,Account Type,Type,Amount,Note
+2025-11-08 18:40:32,checking,DEPOSIT,$50.00,
+2025-11-08 18:40:40,checking,WITHDRAW,$100.00,
+2025-11-08 19:41:26,checking,DEPOSIT,$100.00,
+2025-11-08 19:45:13,checking,INTERNAL_MOVE,$20.00,to savings
+2025-11-08 19:45:13,savings,INTERNAL_MOVE,$20.00,from checking

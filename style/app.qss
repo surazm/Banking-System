@@ -1,0 +1,78 @@
+/* ---------- App background + default font ---------- */
+QWidget {
+  background: #0f172a;               /* slate-900 */
+  color: #e2e8f0;                    /* slate-200 */
+  font-family: "Segoe UI", "Inter", "SF Pro Text", Arial, sans-serif;
+  font-size: 11pt;
+}
+
+/* Headings */
+QLabel[h1="true"] { font-size: 26pt; font-weight: 700; color: #c7d2fe; } /* indigo-200 */
+QLabel[h2="true"] { font-size: 18pt; font-weight: 600; color: #e2e8f0; }
+
+/* Card container */
+QFrame#card {
+  background: #0b1220;               /* slightly lighter than bg */
+  border: 1px solid #1f2a44;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+/* Line edits & combos */
+QLineEdit, QComboBox, QDateEdit, QSpinBox, QDoubleSpinBox, QTextEdit, QPlainTextEdit {
+  background: #0b1220;
+  border: 1px solid #334155;         /* slate-700 */
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QTextEdit:focus, QPlainTextEdit:focus {
+  border: 1px solid #3b82f6;         /* blue-500 */
+}
+
+/* Buttons: use a dynamic property btnType: primary | neutral | danger */
+QPushButton {
+  background: #1d4ed8;               /* blue-700 */
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  color: #ffffff;
+  font-weight: 600;
+}
+QPushButton:hover { background: #2563eb; }   /* blue-600 */
+QPushButton:pressed { background: #1e40af; } /* blue-800 */
+QPushButton:disabled { background: #1f2944; color: #94a3b8; }
+
+/* Neutral (secondary) */
+QPushButton[btnType="neutral"] {
+  background: #0b1220;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+}
+QPushButton[btnType="neutral"]:hover { border-color: #3b82f6; }
+
+/* Danger */
+QPushButton[btnType="danger"] {
+  background: #b91c1c;               /* red-700 */
+}
+QPushButton[btnType="danger"]:hover { background: #dc2626; }
+
+/* Table (Transactions) */
+QHeaderView::section {
+  background: #0b1220;
+  color: #cbd5e1;
+  padding: 6px 8px;
+  border: none;
+  border-bottom: 1px solid #1f2a44;
+}
+QTableWidget {
+  background: #0b1220;
+  gridline-color: #1f2a44;
+  border: 1px solid #1f2a44;
+  border-radius: 12px;
+}
+QTableWidget::item:selected {
+  background: #172554;               /* indigo-950 */
+}
+
+/* DialogButtonBox (if you keep it) */
+QDialogButtonBox QPushButton { min-width: 110px; }
